@@ -1,10 +1,41 @@
 [
   {
+    "year": 2026,
+    "date": "6-10.07.2026",
+    "conference": "ICERM Rigidity Theory meets Geometric Data Science for Applications in Chemistry and Biology",
+    "location": "Providence, RI, USA",
+    "link": "https://icerm.brown.edu/program/topical_workshop/tw-26-rtg",
+    "title": "Big Data in Structural Bioinformatics: Databases of Entangled Proteins and Nucleic Acids",
+    "type": "Conference without separate sessions",
+    "related_habilitation": true
+  },
+  {
+    "year": 2026,
+    "date": "18-20.06.2026",
+    "conference": "BioInformatics in Torun 2026",
+    "location": "Toruń, Poland",
+    "link": "https://www.ptbi.org.pl/website/conferences/bit_26/",
+    "title": "From Sequence to a Knot: using Large Language Models to Predict the Existence of a Knot in a Protein Directly from its Sequence",
+    "type": "Conference without separate sessions",
+    "related_habilitation": true
+  },
+  {
+    "year": 2026,
+    "date": "26-29.05.2026",
+    "conference": "Mathematics and Computer Science for Materials Innovation",
+    "location": "Liverpool, UK",
+    "link": "https://kurlin.org/macsmin/2026.php",
+    "title": "Knot or not? Identifying Unknotted Proteins in Knotted Families with Sequence-Based Machine Learning Models",
+    "youtube": "https://www.youtube.com/watch?v=hOe0RSCYlE0",
+    "type": "Invited talk, conference without session divisions",
+    "related_habilitation": true
+  },
+  {
     "year": 2025,
     "date": "8-12.09.2025",
     "conference": "Mathematics and Computer Science for Materials Innovation",
     "location": "Online / Liverpool, UK",
-    "link": "https://kurlin.org/macsmin.php",
+    "link": "https://kurlin.org/macsmin/2025.php",
     "title": "Identification of Non-trivial Topologies in Biopolymers",
     "youtube": "https://www.youtube.com/watch?v=BTJsFVNH1dA",
     "type": "Invited talk, conference without session divisions",
