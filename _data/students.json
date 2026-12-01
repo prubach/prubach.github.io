@@ -1,25 +1,17 @@
 [
   {
-    "title": "Biznesowe wykorzystanie wolnego i otwartego oprogramowania w branży informatycznej",
-    "author": "Justyna Małgorzaciak",
-    "year": "2017",
-    "url": "https://apd.sgh.waw.pl/diplomas/68194/",
-    "lang": "PL",
-    "category": "master"
-  },
-  {
-    "title": "XYZŹŻ",
-    "author": "Sebastian Kołnier",
+    "title": "Praca magisterska na kierunku: Metody ilościowe w ekonomii i systemy informacyjne u promotora: dr Rubach Paweł Stefan",
+    "author": "Małgorzata Rakowska",
     "year": null,
-    "url": "https://apd.sgh.waw.pl/diplomas/74557/",
+    "url": "https://apd.sgh.waw.pl/diplomas/80211/",
     "lang": "PL",
     "category": "master"
   },
   {
-    "title": "Analiza ruchu sieci bezprzewodowej jako źródło wiedzy o otoczeniu i zachowaniach ludzi",
-    "author": "Michał Korzeń",
-    "year": "2018",
-    "url": "https://apd.sgh.waw.pl/diplomas/74325/",
+    "title": "Wykorzystanie hurtowni danych i analityki biznesowej na przykładzie branży telekomunikacyjnej",
+    "author": "Sebastian Dziadkowiec",
+    "year": "2013",
+    "url": "https://apd.sgh.waw.pl/diplomas/22989/",
     "lang": "PL",
     "category": "master"
   },
@@ -72,10 +64,10 @@
     "category": "master"
   },
   {
-    "title": "Wykorzystanie hurtowni danych i analityki biznesowej na przykładzie branży telekomunikacyjnej",
-    "author": "Sebastian Dziadkowiec",
-    "year": "2013",
-    "url": "https://apd.sgh.waw.pl/diplomas/22989/",
+    "title": "Biznesowe wykorzystanie wolnego i otwartego oprogramowania w branży informatycznej",
+    "author": "Justyna Małgorzaciak",
+    "year": "2017",
+    "url": "https://apd.sgh.waw.pl/diplomas/68194/",
     "lang": "PL",
     "category": "master"
   },
@@ -104,26 +96,26 @@
     "category": "master"
   },
   {
+    "title": "Analiza ruchu sieci bezprzewodowej jako źródło wiedzy o otoczeniu i zachowaniach ludzi",
+    "author": "Michał Korzeń",
+    "year": "2018",
+    "url": "https://apd.sgh.waw.pl/diplomas/74325/",
+    "lang": "PL",
+    "category": "master"
+  },
+  {
+    "title": "XYZŹŻ",
+    "author": "Sebastian Kołnier",
+    "year": null,
+    "url": "https://apd.sgh.waw.pl/diplomas/74557/",
+    "lang": "PL",
+    "category": "master"
+  },
+  {
     "title": "Przegląd wybranych rozwiązań uczenia maszynowego, szeroko rozumianej analityki oraz ich praktyczne zastosowanie",
     "author": "Łukasz Brzozowski",
     "year": "2019",
     "url": "https://apd.sgh.waw.pl/diplomas/77990/",
-    "lang": "PL",
-    "category": "master"
-  },
-  {
-    "title": "SQL vs NoSQL: Porównanie wydajności systemów baz danych MySQL oraz Apache Cassandra",
-    "author": "Natalia Fałek",
-    "year": "2020",
-    "url": "https://apd.sgh.waw.pl/diplomas/79888/",
-    "lang": "PL",
-    "category": "master"
-  },
-  {
-    "title": "Zagrożenia bezpieczeństwa sieciowego w postaci blokady usług oraz kradzieży danych",
-    "author": "Mateusz Orzoł",
-    "year": "2019",
-    "url": "https://apd.sgh.waw.pl/diplomas/79878/",
     "lang": "PL",
     "category": "master"
   },
@@ -136,18 +128,26 @@
     "category": "master"
   },
   {
-    "title": "Zastosowanie sieci neuronowych w prognozowaniu przebiegu akcji w męskiej piłce siatkowej",
-    "author": "Michał Serdak",
-    "year": "2020",
-    "url": "https://apd.sgh.waw.pl/diplomas/80082/",
+    "title": "Zagrożenia bezpieczeństwa sieciowego w postaci blokady usług oraz kradzieży danych",
+    "author": "Mateusz Orzoł",
+    "year": "2019",
+    "url": "https://apd.sgh.waw.pl/diplomas/79878/",
     "lang": "PL",
     "category": "master"
   },
   {
-    "title": "Praca magisterska na kierunku: Metody ilościowe w ekonomii i systemy informacyjne u promotora: dr Rubach Paweł Stefan",
-    "author": "Małgorzata Rakowska",
-    "year": null,
-    "url": "https://apd.sgh.waw.pl/diplomas/80211/",
+    "title": "SQL vs NoSQL: Porównanie wydajności systemów baz danych MySQL oraz Apache Cassandra",
+    "author": "Natalia Fałek",
+    "year": "2020",
+    "url": "https://apd.sgh.waw.pl/diplomas/79888/",
+    "lang": "PL",
+    "category": "master"
+  },
+  {
+    "title": "Zastosowanie sieci neuronowych w prognozowaniu przebiegu akcji w męskiej piłce siatkowej",
+    "author": "Michał Serdak",
+    "year": "2020",
+    "url": "https://apd.sgh.waw.pl/diplomas/80082/",
     "lang": "PL",
     "category": "master"
   },
@@ -160,18 +160,18 @@
     "category": "master"
   },
   {
-    "title": "Prezentacja procesu budowy modeli uczenia maszynowego na przykładzie wyceny i klasyfikacji nieruchomości",
-    "author": "Michał Basak",
-    "year": "2020",
-    "url": "https://apd.sgh.waw.pl/diplomas/86425/",
-    "lang": "PL",
-    "category": "master"
-  },
-  {
     "title": "Porównanie zastosowania oprogramowania komercyjnego oraz Open source w raportowaniu, analizie danych i Business Intelligence",
     "author": "Przemysław Kępka",
     "year": "2020",
     "url": "https://apd.sgh.waw.pl/diplomas/86392/",
+    "lang": "PL",
+    "category": "master"
+  },
+  {
+    "title": "Prezentacja procesu budowy modeli uczenia maszynowego na przykładzie wyceny i klasyfikacji nieruchomości",
+    "author": "Michał Basak",
+    "year": "2020",
+    "url": "https://apd.sgh.waw.pl/diplomas/86425/",
     "lang": "PL",
     "category": "master"
   },
@@ -690,7 +690,7 @@
   {
     "title": "System rekomendacji zawodników w Fantasy Premier League z wykorzystaniem metod uczenia maszynowego",
     "author": "Bartłomiej Zawadzki-Gładyszewski",
-    "year": null,
+    "year": "2026",
     "url": "https://apd.sgh.waw.pl/diplomas/110108/",
     "lang": "PL",
     "category": "master"
@@ -714,7 +714,7 @@
   {
     "title": "Dane on-chain i sentyment inwestorów w prognozowaniu kierunku ceny bitcoina metodami uczenia maszynowego",
     "author": "Krzysztof Borkowski",
-    "year": null,
+    "year": "2026",
     "url": "https://apd.sgh.waw.pl/diplomas/111037/",
     "lang": "PL",
     "category": "master"
@@ -722,7 +722,7 @@
   {
     "title": "Zgodność wybranych baz danych z założeniami twierdzenia CAP",
     "author": "Karolina Owczarek",
-    "year": null,
+    "year": "2026",
     "url": "https://apd.sgh.waw.pl/diplomas/111062/",
     "lang": "PL",
     "category": "master"
@@ -734,30 +734,6 @@
     "url": "https://apd.sgh.waw.pl/diplomas/111110/",
     "lang": "PL",
     "category": "master"
-  },
-  {
-    "title": "Zastosowanie technologii Data Loss Prevention w nowoczesnych korporacjach",
-    "author": "Michał Serdak",
-    "year": "2017",
-    "url": "https://apd.sgh.waw.pl/diplomas/68707/",
-    "lang": "PL",
-    "category": "bachelor"
-  },
-  {
-    "title": "Oprogramowanie Open Source z perspektywy producenta - praca hobbystyczna czy sposób na zarobek?",
-    "author": "Kinga Kozłowska",
-    "year": "2018",
-    "url": "https://apd.sgh.waw.pl/diplomas/75136/",
-    "lang": "PL",
-    "category": "bachelor"
-  },
-  {
-    "title": "Nowe trendy w bazach danych - bazy NoSQL",
-    "author": "Tomasz Wietrzyk",
-    "year": "2018",
-    "url": "https://apd.sgh.waw.pl/diplomas/75364/",
-    "lang": "PL",
-    "category": "bachelor"
   },
   {
     "title": "Multithreaded Backtesting System of Trading Algorithms for the Foreign Exchange Market",
@@ -784,11 +760,11 @@
     "category": "bachelor"
   },
   {
-    "title": "Open Source Software in Business",
-    "author": "Miłosz Janas",
-    "year": "2018",
-    "url": "https://apd.sgh.waw.pl/diplomas/74979/",
-    "lang": "EN",
+    "title": "Zastosowanie technologii Data Loss Prevention w nowoczesnych korporacjach",
+    "author": "Michał Serdak",
+    "year": "2017",
+    "url": "https://apd.sgh.waw.pl/diplomas/68707/",
+    "lang": "PL",
     "category": "bachelor"
   },
   {
@@ -800,11 +776,27 @@
     "category": "bachelor"
   },
   {
-    "title": "Possibilities of Data Analysis of Internet of Things as a Tool for Achieving Marketing Objectives",
-    "author": "Aryna Starastsina",
+    "title": "Open Source Software in Business",
+    "author": "Miłosz Janas",
     "year": "2018",
-    "url": "https://apd.sgh.waw.pl/diplomas/76369/",
+    "url": "https://apd.sgh.waw.pl/diplomas/74979/",
     "lang": "EN",
+    "category": "bachelor"
+  },
+  {
+    "title": "Oprogramowanie Open Source z perspektywy producenta - praca hobbystyczna czy sposób na zarobek?",
+    "author": "Kinga Kozłowska",
+    "year": "2018",
+    "url": "https://apd.sgh.waw.pl/diplomas/75136/",
+    "lang": "PL",
+    "category": "bachelor"
+  },
+  {
+    "title": "Nowe trendy w bazach danych - bazy NoSQL",
+    "author": "Tomasz Wietrzyk",
+    "year": "2018",
+    "url": "https://apd.sgh.waw.pl/diplomas/75364/",
+    "lang": "PL",
     "category": "bachelor"
   },
   {
@@ -813,6 +805,14 @@
     "year": "2018",
     "url": "https://apd.sgh.waw.pl/diplomas/76333/",
     "lang": "PL",
+    "category": "bachelor"
+  },
+  {
+    "title": "Possibilities of Data Analysis of Internet of Things as a Tool for Achieving Marketing Objectives",
+    "author": "Aryna Starastsina",
+    "year": "2018",
+    "url": "https://apd.sgh.waw.pl/diplomas/76369/",
+    "lang": "EN",
     "category": "bachelor"
   },
   {
@@ -828,14 +828,6 @@
     "author": "Mariusz Miros",
     "year": "2018",
     "url": "https://apd.sgh.waw.pl/diplomas/76684/",
-    "lang": "PL",
-    "category": "bachelor"
-  },
-  {
-    "title": "Przewidywanie cen energii elektrycznej na rynku dnia następnego za pomocą złożonych modeli ARIMA oraz sieci neuronowych LSTM",
-    "author": "Bartosz Karczewski",
-    "year": "2020",
-    "url": "https://apd.sgh.waw.pl/diplomas/89118/",
     "lang": "PL",
     "category": "bachelor"
   },
@@ -860,6 +852,14 @@
     "author": "Karol Michalak",
     "year": "2019",
     "url": "https://apd.sgh.waw.pl/diplomas/82301/",
+    "lang": "PL",
+    "category": "bachelor"
+  },
+  {
+    "title": "Przewidywanie cen energii elektrycznej na rynku dnia następnego za pomocą złożonych modeli ARIMA oraz sieci neuronowych LSTM",
+    "author": "Bartosz Karczewski",
+    "year": "2020",
+    "url": "https://apd.sgh.waw.pl/diplomas/89118/",
     "lang": "PL",
     "category": "bachelor"
   },
