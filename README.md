@@ -10,7 +10,7 @@ Needs ruby and jekyll:
 
 ```
 sudo apt install ruby-full
-gem install bundler jekyll minima
+gem install bundler jekyll minima eventmachine
 ```
 
 Start:
