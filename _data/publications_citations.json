@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-12-04",
   "sources": [
     "scopus",
     "semanticscholar",
@@ -253,11 +253,11 @@
       ],
       "publisher": "Informa UK Limited",
       "citation_counts": {
-        "scopus": 19,
-        "semanticscholar": 27,
-        "openalex": 29,
-        "crossref": 24,
-        "webofscience": 20
+        "scopus": 20,
+        "semanticscholar": 28,
+        "openalex": 32,
+        "crossref": 27,
+        "webofscience": 22
       },
       "citations": {
         "scopus": [],
@@ -703,8 +703,8 @@
       "citation_counts": {
         "scopus": 66,
         "semanticscholar": 89,
-        "openalex": 90,
-        "crossref": 71,
+        "openalex": 91,
+        "crossref": 72,
         "webofscience": 55
       },
       "citations": {
@@ -794,9 +794,9 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 105,
-        "semanticscholar": 118,
-        "openalex": 139,
-        "crossref": 124,
+        "semanticscholar": 119,
+        "openalex": 140,
+        "crossref": 125,
         "webofscience": 98
       },
       "citations": {
