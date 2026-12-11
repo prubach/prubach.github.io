@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-11",
   "sources": [
     "scopus",
     "semanticscholar",
@@ -187,9 +187,9 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 2,
-        "semanticscholar": 3,
+        "semanticscholar": 4,
         "openalex": 4,
-        "crossref": 3,
+        "crossref": 4,
         "webofscience": 2
       },
       "citations": {
@@ -253,11 +253,11 @@
       ],
       "publisher": "Informa UK Limited",
       "citation_counts": {
-        "scopus": 20,
-        "semanticscholar": 28,
-        "openalex": 32,
-        "crossref": 27,
-        "webofscience": 22
+        "scopus": 21,
+        "semanticscholar": 30,
+        "openalex": 34,
+        "crossref": 28,
+        "webofscience": 23
       },
       "citations": {
         "scopus": [],
@@ -319,9 +319,9 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 17,
-        "semanticscholar": 21,
+        "semanticscholar": 22,
         "openalex": 22,
-        "crossref": 19,
+        "crossref": 20,
         "webofscience": 16
       },
       "citations": {
@@ -644,9 +644,9 @@
       ],
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
-        "scopus": 77,
+        "scopus": 78,
         "semanticscholar": 72,
-        "openalex": 84,
+        "openalex": 85,
         "crossref": 90
       },
       "citations": {
@@ -701,11 +701,11 @@
       ],
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
-        "scopus": 66,
-        "semanticscholar": 89,
+        "scopus": 67,
+        "semanticscholar": 90,
         "openalex": 91,
-        "crossref": 72,
-        "webofscience": 55
+        "crossref": 74,
+        "webofscience": 56
       },
       "citations": {
         "scopus": [],
@@ -793,11 +793,11 @@
       ],
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
-        "scopus": 105,
+        "scopus": 107,
         "semanticscholar": 119,
-        "openalex": 140,
+        "openalex": 137,
         "crossref": 125,
-        "webofscience": 98
+        "webofscience": 99
       },
       "citations": {
         "scopus": [],
@@ -849,7 +849,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 0,
-        "openalex": 1,
+        "openalex": 2,
         "crossref": 1,
         "webofscience": 0
       },
@@ -877,7 +877,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 1,
-        "openalex": 2,
+        "openalex": 1,
         "crossref": 1
       },
       "citations": {
@@ -1014,7 +1014,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 0,
-        "openalex": 5,
+        "openalex": 6,
         "crossref": 0
       },
       "citations": {
@@ -1041,7 +1041,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 0,
-        "openalex": 6,
+        "openalex": 7,
         "crossref": 0
       },
       "citations": {
