@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-17",
   "sources": [
     "scopus",
     "semanticscholar",
@@ -190,7 +190,7 @@
         "semanticscholar": 4,
         "openalex": 4,
         "crossref": 4,
-        "webofscience": 2
+        "webofscience": 3
       },
       "citations": {
         "scopus": [],
@@ -255,7 +255,7 @@
       "citation_counts": {
         "scopus": 21,
         "semanticscholar": 30,
-        "openalex": 34,
+        "openalex": 35,
         "crossref": 28,
         "webofscience": 23
       },
@@ -320,9 +320,9 @@
       "citation_counts": {
         "scopus": 17,
         "semanticscholar": 22,
-        "openalex": 22,
+        "openalex": 21,
         "crossref": 20,
-        "webofscience": 16
+        "webofscience": 17
       },
       "citations": {
         "scopus": [],
@@ -358,7 +358,7 @@
       "citation_counts": {
         "scopus": 10,
         "semanticscholar": 10,
-        "openalex": 14,
+        "openalex": 13,
         "crossref": 11,
         "webofscience": 9
       },
@@ -423,7 +423,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 1,
-        "openalex": 14,
+        "openalex": 13,
         "crossref": 0
       },
       "citations": {
@@ -486,7 +486,7 @@
       "citation_counts": {
         "scopus": 31,
         "semanticscholar": 27,
-        "openalex": 39,
+        "openalex": 40,
         "crossref": 36,
         "webofscience": 24
       },
@@ -551,7 +551,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 3,
-        "openalex": 39,
+        "openalex": 40,
         "crossref": 4
       },
       "citations": {
@@ -645,9 +645,9 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 78,
-        "semanticscholar": 72,
-        "openalex": 85,
-        "crossref": 90
+        "semanticscholar": 74,
+        "openalex": 87,
+        "crossref": 92
       },
       "citations": {
         "scopus": [],
@@ -702,10 +702,10 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 67,
-        "semanticscholar": 90,
-        "openalex": 91,
+        "semanticscholar": 91,
+        "openalex": 90,
         "crossref": 74,
-        "webofscience": 56
+        "webofscience": 57
       },
       "citations": {
         "scopus": [],
@@ -795,7 +795,7 @@
       "citation_counts": {
         "scopus": 107,
         "semanticscholar": 119,
-        "openalex": 137,
+        "openalex": 138,
         "crossref": 125,
         "webofscience": 99
       },
