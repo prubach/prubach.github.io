@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-24",
   "sources": [
     "scopus",
     "semanticscholar",
@@ -156,7 +156,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 1,
-        "openalex": 1,
+        "openalex": 2,
         "crossref": 0,
         "webofscience": 0
       },
@@ -186,9 +186,9 @@
       ],
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
-        "scopus": 2,
+        "scopus": 3,
         "semanticscholar": 4,
-        "openalex": 4,
+        "openalex": 5,
         "crossref": 4,
         "webofscience": 3
       },
@@ -222,8 +222,8 @@
       "publisher": "International Union of Crystallography (IUCr)",
       "citation_counts": {
         "scopus": 8,
-        "semanticscholar": 8,
-        "openalex": 13,
+        "semanticscholar": 9,
+        "openalex": 14,
         "crossref": 12,
         "webofscience": 9
       },
@@ -253,11 +253,11 @@
       ],
       "publisher": "Informa UK Limited",
       "citation_counts": {
-        "scopus": 21,
-        "semanticscholar": 30,
-        "openalex": 35,
+        "scopus": 23,
+        "semanticscholar": 32,
+        "openalex": 36,
         "crossref": 28,
-        "webofscience": 23
+        "webofscience": 24
       },
       "citations": {
         "scopus": [],
@@ -288,8 +288,8 @@
       "publisher": "International Union of Crystallography (IUCr)",
       "citation_counts": {
         "scopus": 9,
-        "semanticscholar": 7,
-        "openalex": 12,
+        "semanticscholar": 9,
+        "openalex": 13,
         "crossref": 12,
         "webofscience": 10
       },
@@ -318,9 +318,9 @@
       ],
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
-        "scopus": 17,
+        "scopus": 18,
         "semanticscholar": 22,
-        "openalex": 21,
+        "openalex": 24,
         "crossref": 20,
         "webofscience": 17
       },
@@ -456,7 +456,7 @@
         "scopus": 0,
         "semanticscholar": 6,
         "openalex": 6,
-        "crossref": 3
+        "crossref": 5
       },
       "citations": {
         "scopus": [],
@@ -486,8 +486,8 @@
       "citation_counts": {
         "scopus": 31,
         "semanticscholar": 27,
-        "openalex": 40,
-        "crossref": 36,
+        "openalex": 41,
+        "crossref": 37,
         "webofscience": 24
       },
       "citations": {
@@ -519,9 +519,9 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 34,
-        "semanticscholar": 35,
-        "openalex": 41,
-        "crossref": 44,
+        "semanticscholar": 36,
+        "openalex": 43,
+        "crossref": 45,
         "webofscience": 33
       },
       "citations": {
@@ -551,7 +551,7 @@
       "citation_counts": {
         "scopus": 0,
         "semanticscholar": 3,
-        "openalex": 40,
+        "openalex": 41,
         "crossref": 4
       },
       "citations": {
@@ -645,9 +645,9 @@
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
         "scopus": 78,
-        "semanticscholar": 74,
-        "openalex": 87,
-        "crossref": 92
+        "semanticscholar": 76,
+        "openalex": 89,
+        "crossref": 93
       },
       "citations": {
         "scopus": [],
@@ -701,10 +701,10 @@
       ],
       "publisher": "Oxford University Press (OUP)",
       "citation_counts": {
-        "scopus": 67,
+        "scopus": 68,
         "semanticscholar": 91,
-        "openalex": 90,
-        "crossref": 74,
+        "openalex": 91,
+        "crossref": 76,
         "webofscience": 57
       },
       "citations": {
@@ -760,7 +760,7 @@
       "citation_counts": {
         "scopus": 10,
         "semanticscholar": 13,
-        "openalex": 14,
+        "openalex": 15,
         "crossref": 12,
         "webofscience": 9
       },
@@ -795,8 +795,8 @@
       "citation_counts": {
         "scopus": 107,
         "semanticscholar": 119,
-        "openalex": 138,
-        "crossref": 125,
+        "openalex": 140,
+        "crossref": 127,
         "webofscience": 99
       },
       "citations": {
